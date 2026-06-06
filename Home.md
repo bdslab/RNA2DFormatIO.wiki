@@ -20,7 +20,7 @@
 | [Managing Loaded Files](Managing-Loaded-Files) | List, remove, reset |
 | [Exception Handling](Exception-Handling) | Error types and robust patterns |
 | [Examples](Examples) | Complete working code examples |
-| [Notes & Limitations](Notes-and-Limitations) | Thread safety, edge cases |
+| [[Notes & Limitations]] | Thread safety, edge cases |
  
 ---
  
